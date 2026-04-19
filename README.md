@@ -3,6 +3,13 @@
 ## 📌 Overview
 This guide provides solutions for common IT issues and helps users troubleshoot problems step by step.
 
+## 📚 Table of Contents
+- Problem 1: No Internet Connection
+- Problem 2: Slow Computer
+- Problem 3: Application Not Opening
+- Problem 4: WiFi Connected but No Internet
+- Problem 5: Computer Not Turning On
+
 ## 🔧 Problem 1: No Internet Connection
 
 ### Possible Causes:
@@ -65,3 +72,17 @@ Benefits:
 
 This project was created as part of my journey to become an IT Support Engineer.  
 I am learning troubleshooting, networking, and cloud technologies.
+ ---
+
+## ⚡ Problem 5: Computer Not Turning On
+
+### Possible Causes:
+- Power supply issue
+- Battery problem
+- Hardware failure
+
+### Solution:
+1. Check power cable
+2. Try another power outlet
+3. Remove and reconnect battery (for laptops)
+4. Check if power supply is working
