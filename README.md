@@ -1,3 +1,4 @@
+
 # IT Troubleshooting Guide
 
 ## 🔧 Problem 1: No Internet Connection
@@ -37,3 +38,24 @@ Benefits:
 - No hardware needed
 - Scalable resources
 - High availability
+---
+
+## 🌐 Problem 4: WiFi Connected but No Internet
+
+### Possible Causes:
+- DNS issue
+- Router problem
+- ISP issue
+
+### Solution:
+1. Restart the router
+2. Change DNS to 8.8.8.8
+3. Run network troubleshooter
+4. Contact ISP if needed
+
+---
+
+## 👩‍💻 About Me
+
+This project was created as part of my journey to become an IT Support Engineer.  
+I am learning troubleshooting, networking, and cloud technologies.
