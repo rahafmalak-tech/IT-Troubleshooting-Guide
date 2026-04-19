@@ -1,5 +1,7 @@
 
 # IT Troubleshooting Guide
+## 📌 Overview
+This guide provides solutions for common IT issues and helps users troubleshoot problems step by step.
 
 ## 🔧 Problem 1: No Internet Connection
 
@@ -52,7 +54,11 @@ Benefits:
 2. Change DNS to 8.8.8.8
 3. Run network troubleshooter
 4. Contact ISP if needed
-
+   
+ ### Useful Commands:
+- ipconfig /all
+- ping google.com
+- nslookup google.com
 ---
 
 ## 👩‍💻 About Me
