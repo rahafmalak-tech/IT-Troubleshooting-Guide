@@ -1,2 +1,39 @@
-# IT-Troubleshooting-Guide
-Simple guide for solving common IT problems
+# IT Troubleshooting Guide
+
+## 🔧 Problem 1: No Internet Connection
+
+### Possible Causes:
+- Router issue
+- DNS problem
+- Network configuration error
+
+### Solution:
+1. Restart the router
+2. Check IP address using ipconfig
+3. Change DNS to 8.8.8.8
+4. Test connection
+
+---
+
+## 💻 Problem 2: Slow Computer
+
+### Possible Causes:
+- Too many background apps
+- Low RAM
+- Malware
+
+### Solution:
+1. Close unnecessary programs
+2. Check Task Manager
+3. Run antivirus scan
+
+---
+
+## ☁️ Cloud Example
+
+Companies can use Microsoft Azure instead of physical servers.
+
+Benefits:
+- No hardware needed
+- Scalable resources
+- High availability
